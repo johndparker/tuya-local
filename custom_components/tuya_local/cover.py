@@ -142,9 +142,9 @@ class TuyaLocalCover(TuyaLocalEntity, CoverEntity):
         pos = self.current_cover_position
         if pos is None:
             return None
-        if pos < 5:
+        if pos < 6:
             return "closed"
-        elif pos > 95:
+        elif pos > 94:
             return "opened"
 
         if (
